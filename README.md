@@ -18,20 +18,20 @@ Here are some ideas to get you started:
 
 ```
 ┌──────────────────────────────────────────────────────────────┐
-│  whoami                                                       │
+│  whoami                                                      │
 ├──────────────────────────────────────────────────────────────┤
 │ >>whoami
                                                                │
-│  Host ......................... SNU Chennai                  │
-│                                  B.Tech CSE — Cybersecurity   │
-│                                                                │
-│  Focus ........................ Network Security ·           │
-│                                  Systems Programming · DSA    │
-│                                                                │
-│  Languages ..................... C · C++ · Python             │
-│                                                                │
-│  Tools .......................... Bash · SQL · Git · LaTeX     │
-│                                                                │
+│  Education ...................... B.Tech CSE — Cybersecurity │
+│                                                              │
+│                                                              │
+│  Focus ........Network Security · Systems Programming · DSA  │
+│                                                              │
+│                                                              │
+│  Languages ..................... C · C++ · Python            │
+│                                                              │
+│  Tools .......................... Bash · SQL · Git           │
+│                                                              │
 └──────────────────────────────────────────────────────────────┘
 ```
 
@@ -41,8 +41,7 @@ Here are some ideas to get you started:
 
 ## About Me
 
-Cybersecurity & Systems-focused CS undergrad who spends most days somewhere between packet captures and segfaults. I like breaking things down to understand how they actually work — whether that's a network stream, a low-level exploit, or a piece of code that refuses to compile at 2am.
-
+CS Undergrad specializing in Cybersecurity & Systems, a Linux & FOSS connoisseur exploring Cloud Infrastructure and Low-Level Dev.
 <br>
 
 ## Tech Stack
